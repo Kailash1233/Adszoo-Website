@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Navbar } from "@/components/layout/navbar";
@@ -158,6 +159,24 @@ export default async function SolutionPage({ params }: Props) {
             )}
           </div>
         </section>
+
+        {s.product === "unizo" && product.screenshots && (
+          <section className="py-16">
+            <div className="mx-auto max-w-7xl px-6">
+              <h2 className="text-3xl font-bold tracking-tight">See inside Unizo</h2>
+              <p className="mt-3 max-w-3xl text-gray-600">{product.screenshotsNote}</p>
+              <div className="mt-8 grid gap-6 md:grid-cols-2">
+                {product.screenshots.map((sh) => (
+                  <figure key={sh.src} className="overflow-hidden rounded-2xl border bg-white">
+                    <a href={sh.src} target="_blank" rel="noopener" title="Open full size"><Image src={sh.src} alt={sh.alt} width={1920} height={922} className="h-auto w-full transition hover:opacity-90" loading="lazy" /></a>
+                    <figcaption className="p-4 text-sm text-gray-600">{sh.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+              <p className="mt-4 text-xs text-gray-500">* Demo data only. Prices and tax rates shown are not real and do not represent any company.</p>
+            </div>
+          </section>
+        )}
 
         <section className="bg-gray-50 py-16">
           <div className="mx-auto max-w-7xl px-6">

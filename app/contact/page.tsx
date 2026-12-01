@@ -5,7 +5,7 @@ import { FooterSection } from "@/components/layout/sections/footer";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import FaqBlock from "@/components/seo/FaqBlock";
 import { CONTACT, SITE_URL, absUrl, jsonLd, waLink } from "@/lib/site";
-import ContactForm from "./contact-form";
+import EnquiryForm from "@/components/EnquiryForm";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
@@ -79,9 +79,9 @@ const faqs = [
       "Yes. We work with businesses across Tamil Nadu, India and overseas over video calls and WhatsApp, and meet in person in Chennai.",
   },
   {
-    question: "Why do you ask for a monthly marketing budget?",
+    question: "Why do you ask for a budget?",
     answer:
-      "So we recommend a plan you can actually run. Pick 'Not sure yet' if you'd like us to suggest a starting budget.",
+      "So we recommend a plan you can actually run. Budgets show in ₹ for Indian phone numbers and in US$ for other countries. Pick 'Not sure yet' if you'd like us to suggest a starting budget.",
   },
 ];
 
@@ -202,11 +202,7 @@ export default function ContactPage() {
 
             {/* Right: form */}
             <div className="order-1 lg:order-2 lg:sticky lg:top-28">
-              <div className="rounded-3xl border border-gray-200 bg-white p-6 shadow-xl md:p-8">
-                <h2 className="text-2xl font-bold tracking-tight">Tell us about your business</h2>
-                <p className="mt-1 mb-6 text-sm text-gray-600">Takes about a minute. Fields marked * are required.</p>
-                <ContactForm />
-              </div>
+              <EnquiryForm kind="service" title="Tell us about your business" subtitle="About a minute. Fields marked * are required." />
             </div>
           </div>
         </section>

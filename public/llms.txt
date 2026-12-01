@@ -1,0 +1,29 @@
+# Adszoo
+
+> Adszoo is a digital marketing and software company in Chromepet, Chennai, India (43, Ramachandra Road, Nehru Nagar, Chromepet, Chennai 600044). We build conversion-focused websites and custom software, and run SEO, AEO (answer engine optimisation), GEO (generative engine optimisation), social media and Google/Meta ads for businesses in India, the US, UK, UAE and Australia. Contact: +91 63690 50929, WhatsApp +91 81900 69737, adszoo.digital@gmail.com.
+
+## Services
+- [SEO services](https://www.adszoo.in/seo-services): technical SEO, buyer-intent content, local SEO, structured data; reported in enquiries.
+- [AEO services](https://www.adszoo.in/aeo-services): answer-first content and schema for Google AI Overviews, featured snippets and voice.
+- [GEO services](https://www.adszoo.in/geo-services): get recommended by ChatGPT, Gemini, Claude and Perplexity.
+- [SEO, AEO & GEO in Chennai](https://www.adszoo.in/seo-services-chennai), [AEO Chennai](https://www.adszoo.in/aeo-services-chennai), [GEO Chennai](https://www.adszoo.in/geo-services-chennai)
+- [SEO, AEO & GEO for the US, UK, UAE & Australia](https://www.adszoo.in/geo-services-usa-uk-uae-australia)
+- [SEO for manufacturers (B2B)](https://www.adszoo.in/services/seo-for-manufacturers)
+- [Website development](https://www.adszoo.in/services/conversion-focused-websites), [E-commerce](https://www.adszoo.in/services/ecommerce-website-development)
+- [Custom software](https://www.adszoo.in/services/custom-software-development), [Mobile apps](https://www.adszoo.in/services/mobile-app-development)
+- [Social media marketing](https://www.adszoo.in/services/social-media-marketing)
+
+## Products
+- [Unizo](https://www.adszoo.in/products/unizo-gst-billing-inventory-software): GST billing, stock and credit software for construction material, hardware and trading businesses; offline or cloud; one-time price.
+- [Smart Queue](https://www.adszoo.in/products/smart-queue-restaurant-queue-management-system): QR waitlist, TV token display and table allocation for restaurants, hotels and messes; Tamil, English, Hindi.
+- [NFC Google Review Card](https://www.adszoo.in/products/nfc-google-review-card): tap-to-review NFC cards with QR backup; bulk orders with custom logo.
+- [PropertyGenie](https://www.adszoo.in/products/propertygenie-real-estate-listing-software): listing pages, WhatsApp share messages and PDF brochures for real estate brokers.
+
+## Tools
+- [Geolix](https://geolix.adszoo.in/): free audit of how AI assistants read and cite a website (0–100 score across ten pillars).
+
+## Proof
+- [Case studies](https://www.adszoo.in/case-study): Srinivasan Chess Academy (local SEO), Hitech Insulation (B2B manufacturer), KVM Agencies (website + billing software), Supreme Aluminium (local SEO).
+
+## Contact
+- [Contact page](https://www.adszoo.in/contact)

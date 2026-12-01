@@ -13,6 +13,7 @@ const PRIORITY = [
   [/^\/(products|services|software)(\/|$)/, 0.9],
   [/^\/nfc-google-review-card\//, 0.8],
   [/^\/seo-aeo-geo-services$/, 0.9],
+  [/^\/(seo|aeo|geo)-services/, 0.9],
   [/^\/case-study(\/|$)/, 0.8],
   [/^\/locations\//, 0.8],
   [/^\/blogs(\/|$)/, 0.7],

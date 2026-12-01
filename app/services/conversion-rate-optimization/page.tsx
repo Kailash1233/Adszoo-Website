@@ -1,3 +1,4 @@
+import EnquiryForm from "@/components/EnquiryForm";
 import { Navbar } from "@/components/layout/navbar";
 import { FooterSection } from "@/components/layout/sections/footer";
 import type { Metadata } from "next";
@@ -165,24 +166,8 @@ export default function ConversionRateOptimization() {
 
         {/* LEAD CAPTURE */}
         <section className="py-24">
-          <div className="max-w-4xl mx-auto px-6 text-center border rounded-xl p-10">
-            <h2 className="text-2xl font-semibold">Get a Free CRO Audit</h2>
-
-            <p className="text-gray-600 mt-3">
-              We’ll show you exactly what’s stopping your website from
-              converting.
-            </p>
-
-            <form className="mt-8 flex flex-col md:flex-row gap-4">
-              <input
-                type="text"
-                placeholder="Your Website URL"
-                className="border px-4 py-3 rounded-lg w-full"
-              />
-              <button className="bg-black text-white px-6 py-3 rounded-lg">
-                Get Audit
-              </button>
-            </form>
+          <div className="max-w-3xl mx-auto px-6">
+            <EnquiryForm kind="service" defaultInterest="Website development" title="Get a free CRO audit" subtitle="We’ll show you exactly what’s stopping your website from converting." />
           </div>
         </section>
 

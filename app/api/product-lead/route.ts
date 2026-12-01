@@ -27,6 +27,9 @@ type Lead = {
   message?: string;
   page?: string;
   website?: string; // prospect's website (optional)
+  country?: string;
+  quantity?: string;
+  logo?: string;
   industry?: string;
   budget?: string;
   challenge?: string;
@@ -54,7 +57,8 @@ export async function POST(req: NextRequest) {
 
   const name = (lead.name || "").trim();
   const phone = (lead.phone || "").trim();
-  if (name.length < 2 || phone.replace(/\D/g, "").length < 8 || !lead.interest) {
+  const email = (lead.email || "").trim();
+  if (name.length < 2 || phone.replace(/\D/g, "").length < 8 || !lead.interest || (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))) {
     return NextResponse.json(
       { ok: false, error: "Please enter your name, a valid phone number and what you're interested in." },
       { status: 400 }
@@ -62,17 +66,24 @@ export async function POST(req: NextRequest) {
   }
 
   const label = lead.kind === "service" ? "Service Enquiry Lead" : "Product Request Lead";
-  const subject = `${label} — ${lead.interest} — ${name}`;
+  // Put the qualifying answer in the subject so leads can be triaged from the inbox.
+  const qualifier = lead.budget || lead.quantity || "";
+  const subject = [label, lead.interest, qualifier, name, lead.country && lead.country !== "IN" ? `(${lead.country})` : ""]
+    .filter(Boolean)
+    .join(" — ");
   const rows: [string, string | undefined][] = [
     ["Interested in", lead.interest],
     ["Name", name],
     ["Phone / WhatsApp", phone],
+    ["Country", lead.country],
     ["Email", lead.email],
     ["Business", lead.company],
     ["Website", lead.website],
     ["Industry", lead.industry],
     ["Monthly marketing budget", lead.budget],
     ["Main challenge", lead.challenge],
+    ["NFC quantity", lead.quantity],
+    ["Logo on cards", lead.logo],
     ["City", lead.city],
     ["Message", lead.message],
     ["Page", lead.page],

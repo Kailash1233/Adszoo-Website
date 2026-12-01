@@ -194,6 +194,17 @@ const allProducts: Product[] = [
       "Credit outstanding visible for every customer, every day",
       "Faster counter billing during peak hours",
     ],
+    screenshotsNote:
+      "Real Unizo screens with demo data. All prices, tax rates, products, customers and figures shown are demo values for illustration only and do not represent any company's real prices or data. Click any screen to view it full size.",
+    screenshots: [
+      { src: "/products/unizo/unizo-main-dashboard.webp", alt: "Unizo billing software dashboard showing today's sales, cash collected, customer dues, stock value and items running low", caption: "Dashboard: today's sales, collections, dues, stock value and low-stock alerts" },
+      { src: "/products/unizo/unizo-billing-screen.webp", alt: "Unizo GST billing screen with customer, items, CGST/SGST summary and split payment (cash, UPI, card, credit)", caption: "Billing: keyboard-fast GST bills with split payment and credit" },
+      { src: "/products/unizo/unizo-product-page.webp", alt: "Unizo product master listing cement, sand, bricks, blocks and TMT steel with purchase price, retail price, GST and stock", caption: "Products: purchase & retail price, GST, HSN and live stock" },
+      { src: "/products/unizo/unizo-stock-page.webp", alt: "Unizo stock page with in-stock quantity, minimum stock and cost value for each item", caption: "Stock: quantities, minimum levels and stock value" },
+      { src: "/products/unizo/unizo-purchase-page.webp", alt: "Unizo purchases list with supplier, supplier invoice number, GST and total", caption: "Purchases: supplier bills with GST, tracked against stock" },
+      { src: "/products/unizo/unizo-sales-dashboard.webp", alt: "Unizo sales history with filters for today, yesterday, this week, this month and returns", caption: "Sales: bill history, part-credit status, reprint and returns" },
+      { src: "/products/unizo/unizo-gst-page.webp", alt: "Unizo GST reports: sales register, purchase register, HSN summary and tax summary with CGST, SGST and IGST", caption: "GST: sales & purchase registers, HSN and tax summaries, CSV export" },
+    ],
     faqs: [
       {
         question: "Does Unizo work without internet?",

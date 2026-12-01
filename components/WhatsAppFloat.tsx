@@ -6,7 +6,6 @@ import { CONTACT, waLink } from "@/lib/site";
 /** Site-wide floating WhatsApp button. Product pages route to the product line. */
 export default function WhatsAppFloat() {
   const pathname = usePathname() || "/";
-  if (pathname.startsWith("/ads") || pathname.startsWith("/landing")) return null;
 
   const isProduct = ["/products", "/software", "/nfc-google-review-card"].some((p) => pathname.startsWith(p));
   const number = isProduct ? CONTACT.productWhatsApp : CONTACT.generalWhatsApp;
