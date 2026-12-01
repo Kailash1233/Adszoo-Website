@@ -1,3 +1,4 @@
+import EnquiryForm from "@/components/EnquiryForm";
 import { Navbar } from "@/components/layout/navbar";
 import { FooterSection } from "@/components/layout/sections/footer";
 import Image from "next/image";
@@ -194,26 +195,8 @@ export default function ConversionFocusedWebsites() {
 
         {/* LEAD CAPTURE (YOU WERE MISSING THIS) */}
         <section className="py-24">
-          <div className="max-w-4xl mx-auto px-6 text-center border rounded-xl p-10 shadow-sm">
-            <h2 className="text-2xl font-semibold">
-              Get a Free Website Conversion Audit
-            </h2>
-
-            <p className="text-gray-600 mt-3">
-              We’ll break down exactly why your site isn’t converting and how to
-              fix it.
-            </p>
-
-            <form className="mt-8 flex flex-col md:flex-row gap-4">
-              <input
-                type="text"
-                placeholder="Your Website URL"
-                className="border px-4 py-3 rounded-lg w-full"
-              />
-              <button className="bg-black text-white px-6 py-3 rounded-lg">
-                Get Audit
-              </button>
-            </form>
+          <div className="max-w-3xl mx-auto px-6">
+            <EnquiryForm kind="service" defaultInterest="Website development" title="Get a free website conversion audit" subtitle="We’ll break down exactly why your site isn’t converting and how to fix it." />
           </div>
         </section>
 

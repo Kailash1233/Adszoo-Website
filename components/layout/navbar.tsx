@@ -28,7 +28,7 @@ interface RouteProps {
 const routeList: RouteProps[] = [
   { href: "/services", label: "Services" },
   { href: "/products", label: "Products" },
-  { href: "/services/seo-for-manufacturers", label: "B2B SEO" },
+  { href: "/seo-aeo-geo-services", label: "SEO · AEO · GEO" },
   { href: "/case-study", label: "Case Studies" },
   { href: "/blogs", label: "Blog" },
   { href: "/contact", label: "Contact" },

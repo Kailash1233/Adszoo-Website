@@ -273,6 +273,60 @@ export const solutionPages: SolutionPage[] = [
     ],
   },
   {
+    slug: "hotel-token-system",
+    product: Q,
+    metaTitle: "Token System for Hotels & Messes | Digital Waiting Token for Restaurants — Smart Queue",
+    metaDescription:
+      "Digital token system for hotels, messes and veg/non-veg restaurants in Tamil Nadu: guests scan a QR, get a token, see it on TV and get a phone alert. No paper, no shouting. Tamil, English, Hindi.",
+    keywords: ["token system for hotel", "hotel waiting token system", "mess token system", "restaurant token machine alternative", "digital token system for restaurant Tamil Nadu"],
+    eyebrow: "Smart Queue for hotels & messes",
+    h1: "Digital Token System for Hotels, Messes & Family Restaurants",
+    quickAnswer:
+      "Smart Queue is a digital token system for hotels and messes. Instead of paper tokens or a staff member calling numbers, guests scan a QR at the entrance, get a token on their phone, watch it on a TV, and get alerted when a table is ready, in Tamil, English or Hindi.",
+    intro:
+      "In Tamil Nadu, the busiest 'hotels' (restaurants and messes) see crowds at every lunch rush and weekend dinner. Paper tokens get lost, numbers get misheard, and families wait at the door instead of in comfort. A digital token system keeps the line fair and the entrance calm.",
+    pains: ["Paper tokens lost, torn or reused", "Staff shouting token numbers over the noise", "Large families waiting while small groups take big tables", "No record of how long people waited or who left"],
+    howItHelps: [
+      { title: "QR token, no paper", description: "Guests scan and get a token on their phone in 20 seconds. The QR changes daily, so screenshots can't be reused." },
+      { title: "TV + voice call-out", description: "Tokens show on any smart TV with a chime and voice announcement in the hall." },
+      { title: "Tamil, English, Hindi", description: "Guests choose their language, which suits local families and travellers alike." },
+      { title: "Best-fit tables", description: "Parties are matched to the right table size automatically, with table merging for big families." },
+      { title: "Phone alerts", description: "Guests can wait in the car or nearby shops and come back when called." },
+      { title: "Daily reports", description: "Tokens per hour, average wait and no-shows to plan staff for rush hours." },
+    ],
+    faqs: [
+      { question: "Is this better than a token printing machine?", answer: "For dine-in waiting, yes: guests don't need to stand near the counter, tokens can't be lost, and tables are matched by party size. Token printers still suit simple takeaway counters." },
+      { question: "Does it work for a mess with fast table turnover?", answer: "Yes. It was demoed for a well-known mess in Erode and is designed for quick turnover and large family groups." },
+      { question: "Can elderly guests without smartphones use it?", answer: "Yes. Staff add them as walk-ins from the dashboard and they watch their token number on the TV." },
+    ],
+  },
+  {
+    slug: "queue-management-system-price-india",
+    product: Q,
+    metaTitle: "Queue Management System Price in India (2026): Token & Waitlist Software Costs Explained",
+    metaDescription:
+      "What does a restaurant queue management system cost in India? Monthly SaaS vs one-time setup vs token machines: what's included, hidden costs and how Smart Queue is priced. Free demo.",
+    keywords: ["queue management system price India", "token system price for restaurant", "restaurant waitlist software cost", "token display system price", "queue management software India"],
+    eyebrow: "Smart Queue · Pricing guide",
+    h1: "Queue Management System Price in India: What You Actually Pay For",
+    quickAnswer:
+      "Restaurant queue systems in India are sold three ways: token printing machines (hardware, one-time), monthly waitlist apps (per outlet, recurring), and one-time setup with a small support retainer. Smart Queue uses the third model: a one-time setup per branch plus hosting and support, and it runs on your existing TV and phones.",
+    intro:
+      "Prices vary widely because products differ: some only print numbers, some are a module inside a POS, and some are full waitlists with TV display, phone alerts and table allocation. Comparing features first avoids paying for the wrong thing.",
+    pains: ["Monthly per-outlet fees that add up across branches", "Hardware token machines that only print numbers", "Hidden costs for SMS, displays or extra users", "Systems that don't support Tamil or allocate tables"],
+    howItHelps: [
+      { title: "One-time setup per branch", description: "Branding, tables, QR posters and TV setup are done once." },
+      { title: "Small hosting & support retainer", description: "Covers cloud hosting, updates and WhatsApp support." },
+      { title: "Uses what you already have", description: "Any smart TV or streaming stick, plus a tablet or phone for the manager." },
+      { title: "Optional add-ons", description: "WhatsApp automation and POS/billing integration only if you need them." },
+    ],
+    faqs: [
+      { question: "How much does a restaurant token system cost in India?", answer: "It depends on the type: basic token printers are a one-time hardware cost, waitlist apps are usually a monthly fee per outlet, and systems like Smart Queue are a one-time setup per branch plus a support retainer. Ask for a quote with your number of branches and tables." },
+      { question: "Are there hidden costs?", answer: "Check for SMS charges, extra display licences, per-user fees and paid integrations. Smart Queue uses phone alerts and WhatsApp sharing without per-message SMS fees by default." },
+      { question: "Can I see it before paying?", answer: "Yes. We give a live demo configured with your table layout before you decide." },
+    ],
+  },
+  {
     slug: "clinic-token-queue-system",
     product: Q,
     metaTitle: "Clinic & Hospital Token System | QR Patient Queue with Phone Alerts — Smart Queue",

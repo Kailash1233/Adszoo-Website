@@ -247,3 +247,29 @@ html {
     transparent 100%
   );
 }
+
+/* Phone input with country flag (react-phone-number-input) */
+.adz-phone.PhoneInput {
+  display: flex;
+  align-items: stretch;
+  gap: 0.5rem;
+}
+.adz-phone .PhoneInputCountry {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 0 0.75rem;
+  background: #fff;
+  margin-right: 0;
+}
+.adz-phone .PhoneInputCountry:focus-within {
+  border-color: #ff6321;
+  box-shadow: 0 0 0 2px rgba(255, 99, 33, 0.2);
+}
+.adz-phone .PhoneInputCountryIcon {
+  width: 1.6em;
+  height: 1.1em;
+  box-shadow: none;
+}
+.adz-phone .PhoneInputCountrySelectArrow {
+  margin-left: 0.5rem;
+}

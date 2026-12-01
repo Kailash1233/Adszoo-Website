@@ -212,10 +212,10 @@ export default async function ProductPage({ params }: Props) {
             <div className="mx-auto max-w-7xl px-6">
               <h2 className="text-3xl font-bold tracking-tight md:text-4xl">See {p.name} in action</h2>
               {p.screenshotsNote && <p className="mt-3 text-gray-600">{p.screenshotsNote}</p>}
-              <div className="mt-10 grid gap-6 md:grid-cols-3">
+              <div className={`mt-10 grid gap-6 ${p.name === "Unizo" ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
                 {p.screenshots.filter((s) => !s.portrait).map((s) => (
                   <figure key={s.src} className="overflow-hidden rounded-2xl border bg-white">
-                    <Image src={s.src} alt={s.alt} width={1400} height={875} className="h-auto w-full" loading="lazy" />
+                    <a href={s.src} target="_blank" rel="noopener" title="Open full size"><Image src={s.src} alt={s.alt} width={p.name === "Unizo" ? 1920 : 1400} height={p.name === "Unizo" ? 922 : 875} className="h-auto w-full transition hover:opacity-90" loading="lazy" /></a>
                     <figcaption className="p-4 text-sm text-gray-600">{s.caption}</figcaption>
                   </figure>
                 ))}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import AnalyticsLightboxGallery from "@/components/AnalyticsLightboxGallery";
+import SearchHubLinks from "@/components/search/SearchHubLinks";
 
 /**
  * ─────────────────────────────────────────────────────────────────────────
@@ -625,6 +626,8 @@ export default function SeoAeoGeoPage() {
           Real, combined results across active client engagements
         </p>
       </section>
+
+      <SearchHubLinks />
 
       {/* ── THE THREE PILLARS ──────────────────────────────────────── */}
       <section className="relative mx-auto max-w-6xl px-6 py-20">
