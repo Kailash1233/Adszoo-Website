@@ -797,7 +797,7 @@ const basePosts: BlogPost[] = [
   },
   {
     slug: "local-seo-small-business-guide",
-    title: "Local SEO Guide for Small Businesses in 2025",
+    title: "Local SEO Guide for Small Businesses in Chennai (2026)",
     description:
       "Learn simple steps to rank higher on Google Maps and local search. Get more calls and visits with easy local SEO tips.",
     content: `
@@ -888,12 +888,12 @@ const basePosts: BlogPost[] = [
       <li>• Post weekly updates on your Google Business Profile (offers, events, new services).</li>
       <li>• Add FAQs with keywords (e.g., “How much does website design cost in Chennai?”).</li>
       <li>• Use schema markup to tell Google more about your business.</li>
-      <li>• Invest in <a href="/services/seo" target="_blank">SEO services with Adszoo</a> for faster results.</li>
+      <li>• Invest in <a href="/seo-services" target="_blank">SEO services with Adszoo</a> for faster results.</li>
     </ul>
 
     <br />
     <h2>Why Work with Adszoo for Local SEO in Chennai?</h2><br />
-    <p>At <strong><a href="https://www.adszoo.in/">Adszoo</a></strong>, we help businesses in Chennai, Chromepet, Anna Nagar, Velachery, and across Tamil Nadu dominate local search. Our <a href="/services/seo">Local SEO services</a> include:</p>
+    <p>At <strong><a href="https://www.adszoo.in/">Adszoo</a></strong>, we help businesses in Chennai, Chromepet, Anna Nagar, Velachery, and across Tamil Nadu dominate local search. Our <a href="/seo-services">Local SEO services</a> include:</p>
     <ul>
       <li>• Premium website design optimized for Google Maps</li>
       <li>• Local keyword targeting</li>
@@ -903,16 +903,42 @@ const basePosts: BlogPost[] = [
     <p>Whether you’re a clinic, salon, builder, or retailer, our strategies bring more calls, visits, and leads.</p>
 
     <br />
-    <p>Local SEO is no longer optional in 2025 - it’s a must-have. If your competitors are ranking on Google Maps and you’re not, you’re losing real customers every single day.</p>
-    <p>Start with the basics: claim your Google Business Profile, use the right keywords, collect reviews, and fix your NAP. Then, take it to the next level with <a href="/services/seo">Adszoo’s Local SEO expertise</a>.</p>
+    <p>Local SEO is no longer optional in 2026 - it’s a must-have. If your competitors are ranking on Google Maps and you’re not, you’re losing real customers every single day.</p>
+    <p>Start with the basics: claim your Google Business Profile, use the right keywords, collect reviews, and fix your NAP. Then, take it to the next level with <a href="/seo-services">Adszoo’s Local SEO expertise</a>.</p>
     <br />
     <p><strong>Remember:</strong> The faster you start, the sooner you’ll see more calls, footfalls, and sales.</p>
     <p><a href="/contact">Contact Adszoo today</a> and let’s rank your Chennai business on top of Google Maps.</p>
+
+    <h2>Local SEO in Chennai: the 2026 checklist</h2>
+    <p><strong>Quick answer:</strong> To rank on Google Maps in Chennai, pick the most accurate primary category, complete every section of your Google Business Profile, post weekly, collect genuine reviews every week, keep your name, address and phone identical on every directory, and build one page per service and area on your website.</p>
+    <table>
+      <thead><tr><th>Task</th><th>How often</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>Check primary and secondary categories</td><td>Once, then every quarter</td><td>Category is one of the strongest relevance signals for the map pack.</td></tr>
+        <tr><td>Post an offer, update or photo on Google</td><td>Weekly</td><td>Shows Google and customers the business is active.</td></tr>
+        <tr><td>Ask for reviews (WhatsApp link, QR or NFC card)</td><td>Every day, at the counter</td><td>Recent, genuine reviews build prominence and trust.</td></tr>
+        <tr><td>Reply to every review</td><td>Within 48 hours</td><td>Replies are public proof that you care about customers.</td></tr>
+        <tr><td>Check Justdial, IndiaMART, Sulekha, Bing Places listings</td><td>Every quarter</td><td>Matching name, address and phone (NAP) everywhere avoids confusing Google.</td></tr>
+        <tr><td>Add or improve an area or service page</td><td>Monthly</td><td>Pages for "service + area" searches rank in normal results and support your Maps listing.</td></tr>
+      </tbody>
+    </table>
+
+    <h3>What is local search marketing?</h3>
+    <p>Local search marketing is everything that gets a business in front of people searching nearby: local SEO (organic Maps and search results), local ads on Google and Meta targeted to a few kilometres around you, and reputation management through reviews. For most Chennai shops, clinics and service businesses, it brings in more calls per rupee than any other channel.</p>
+
+    <h3>Google's own ranking factors</h3>
+    <p>Google says local results are based on <strong>relevance</strong>, <strong>distance</strong> and <strong>prominence</strong> (see <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener">how Google ranks local results</a>). You can't change distance, so local SEO is about relevance (categories, services, pages) and prominence (reviews, links, mentions).</p>
+
+    <h3>Getting reviews without awkward asking</h3>
+    <p>The easiest way we've found is to make reviewing take one tap. Our <a href="/products/nfc-google-review-card">NFC Google review cards</a> open your review form when a customer taps their phone on the card, with a QR code on the back for phones without NFC. Read more in <a href="/blogs/how-to-get-more-google-reviews-chennai">how to get more Google reviews in Chennai</a>.</p>
+
+    <h3>Want us to do it for you?</h3>
+    <p>Adszoo's <a href="/services/local-seo-chennai">local SEO and Google Maps SEO service in Chennai</a> covers your profile, area pages, reviews and citations, with a monthly report of calls and direction requests. Start with a free Maps audit: <a href="https://wa.me/918190069737">WhatsApp us</a> or <a href="/contact">send an enquiry</a>.</p>
   `,
     image: "/blogs/blog12.jpg",
     date: "AUGUST 29, 2025",
     href: "/blogs/local-seo-small-business-guide",
-    metaTitle: "Local SEO for Small Businesses (2026): Rank in Google Maps Step by Step",
+    metaTitle: "Local SEO Chennai Guide (2026): Rank Your Business on Google Maps",
     metaDescription:
       "A step-by-step local SEO checklist: Google Business Profile, reviews, local pages, citations and schema to rank in Google Maps and get more calls in your area.",
     author: "Kailash",
@@ -995,7 +1021,7 @@ const basePosts: BlogPost[] = [
 
     <br />
     <h2>Adszoo’s Instagram Marketing Services in Chennai</h2>
-    <p>At <strong>Adszoo</strong>, we specialize in helping small businesses grow on Instagram. Whether you’re a salon in Chromepet, a dental clinic in Anna Nagar, or an interior designer in Velachery, we create strategies that deliver results. Our <a href="/services/social-media-management">Instagram marketing services</a> include:</p>
+    <p>At <strong>Adszoo</strong>, we specialize in helping small businesses grow on Instagram. Whether you’re a salon in Chromepet, a dental clinic in Anna Nagar, or an interior designer in Velachery, we create strategies that deliver results. Our <a href="/services/social-media-marketing">Instagram marketing services</a> include:</p>
     <ul>
       <li>Content creation (Reels, Carousels, Stories)</li>
       <li>Hashtag and keyword research for Chennai markets</li>

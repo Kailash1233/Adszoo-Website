@@ -488,6 +488,107 @@ export const servicePages: ServicePage[] = [
     ],
   },
   {
+    slug: "local-seo-chennai",
+    name: "Local SEO & Google Maps SEO in Chennai",
+    formInterest: "Google Maps & local SEO",
+    eyebrow: "Google Maps · Google Business Profile · Area pages · Reviews",
+    h1: "Local SEO in Chennai: Rank on Google Maps and Get More Calls",
+    metaTitle: "Local SEO Chennai | Google Maps SEO & Local Search Marketing — Adszoo",
+    metaDescription:
+      "Local SEO and Google Maps SEO in Chennai: Google Business Profile optimisation, area pages, reviews and local citations that bring calls, WhatsApp chats and walk-ins. Free Maps audit.",
+    keywords: [
+      "local SEO Chennai",
+      "Google Maps SEO Chennai",
+      "Google Maps ranking Chennai",
+      "local search marketing services",
+      "local business search engine optimization",
+      "Google Business Profile optimisation Chennai",
+      "local SEO for small business",
+      "local search marketing agency",
+    ],
+    quickAnswer:
+      "Local SEO gets your business into the Google Maps 'map pack' and local search results when people nearby search for what you sell. Adszoo optimises your Google Business Profile, builds a page for each service and Chennai area you serve, sets up a steady review flow and fixes your listings on Justdial, IndiaMART and other directories, then reports calls and direction requests every month.",
+    intro:
+      "Most local buyers in Chennai search with 'near me' or an area name and call one of the three businesses Google shows on the map. Getting into those three depends on three things Google publishes openly: relevance, distance and prominence. We can't move your shop, so we work hard on the other two. That means the right categories and services on your profile, pages that match each area, and enough recent, genuine reviews to beat nearby competitors.",
+    problems: {
+      title: "Why local businesses don't show up on Google Maps",
+      points: [
+        "Wrong or missing primary category on the Google Business Profile.",
+        "Few reviews, old reviews, or reviews nobody replies to.",
+        "Different names, addresses or phone numbers across Google, Justdial and IndiaMART.",
+        "One generic homepage instead of pages for each service and area customers search.",
+        "No posts, photos or product listings for months, so the profile looks inactive.",
+      ],
+    },
+    approach: [
+      { title: "Google Business Profile optimisation", description: "Categories, services, products, photos, Q&A and weekly posts, set up the way Google's local ranking guidelines describe." },
+      { title: "Area & service pages", description: "A useful page for each service and each Chennai area you cover, like the 44 locality pages behind Srinivasan Chess Academy's rankings." },
+      { title: "Review system", description: "A simple way for happy customers to review you: WhatsApp links, QR codes and our NFC tap-to-review cards." },
+      { title: "Citations & NAP consistency", description: "Same name, address and phone on Justdial, IndiaMART, Sulekha, Bing Places, Apple Maps and industry directories." },
+      { title: "Local schema & tracking", description: "LocalBusiness schema, call and WhatsApp tracking, and Google Business Profile insights in one monthly report." },
+      { title: "AI & voice search", description: "Answer-first content so assistants and Google AI Overviews can recommend you for 'best near me' questions." },
+    ],
+    deliverables: [
+      "Google Business Profile audit & optimisation",
+      "Weekly Google posts & photo updates",
+      "Service and area landing pages",
+      "Review request system (WhatsApp, QR, NFC cards)",
+      "Citation cleanup on Indian directories",
+      "LocalBusiness & FAQ schema",
+      "Call, WhatsApp & direction tracking",
+      "Monthly rankings & calls report",
+    ],
+    process: [
+      { step: "Maps audit", description: "Where you rank today in each area, versus the top three competitors." },
+      { step: "Fix the profile", description: "Categories, services, photos and listing consistency." },
+      { step: "Build pages", description: "Service and area pages linked to your profile." },
+      { step: "Grow reviews", description: "A steady flow of genuine reviews and replies." },
+      { step: "Report", description: "Calls, chats, directions and rankings every month." },
+    ],
+    whoFor: [
+      "Clinics, dentists and hospitals",
+      "Shops, showrooms and wholesalers",
+      "Coaching centres and academies",
+      "Restaurants, bakeries and sweet shops",
+      "Builders, interiors and home services",
+      "Manufacturers who want local buyers and walk-in dealers",
+    ],
+    caseStudies: ["srinivasan-chess-academy", "supreme-aluminium", "kvm-agencies"],
+    blogs: ["local-seo-small-business-guide", "how-to-get-more-google-reviews-chennai", "google-ads-keywords-for-local-leads"],
+    related: [
+      { label: "SEO services in Chennai", href: "/seo-services-chennai" },
+      { label: "NFC Google review cards", href: "/products/nfc-google-review-card" },
+      { label: "GEO services in Chennai (AI search)", href: "/geo-services-chennai" },
+      { label: "Digital marketing agency in Chromepet", href: "/locations/digital-marketing-agency-chromepet" },
+    ],
+    externalRefs: [
+      { label: "Google: How local results are ranked", href: "https://support.google.com/business/answer/7091" },
+      { label: "Google Business Profile", href: "https://www.google.com/business/" },
+    ],
+    faqs: [
+      {
+        question: "How long does local SEO take in Chennai?",
+        answer:
+          "Profile fixes and new reviews often show movement on Google Maps within 4–8 weeks. Competitive categories in busy areas like T Nagar, Velachery or GST Road usually need 3–6 months of steady posts, reviews and area pages before you hold a top-three map position.",
+      },
+      {
+        question: "What is the difference between local SEO and normal SEO?",
+        answer:
+          "Normal SEO ranks your website for searches anywhere. Local SEO targets searches with local intent, such as 'near me' or an area name, and focuses on the Google Maps results, your Google Business Profile, reviews and local listings, as well as your website.",
+      },
+      {
+        question: "How do I rank my shop on Google Maps?",
+        answer:
+          "Choose the most accurate primary category, fill every section of your Google Business Profile, add real photos weekly, collect genuine reviews steadily and reply to them, keep your name, address and phone identical everywhere, and link the profile to a website page about that location.",
+      },
+      {
+        question: "Can you help a business with no physical shop?",
+        answer:
+          "Yes. Service-area businesses like home services, interiors or consultants can hide their address and set service areas on Google. We then build area pages for the parts of Chennai you serve so you can rank there too.",
+      },
+    ],
+  },
+  {
     slug: "ecommerce-website-development",
     name: "E-commerce Website Development",
     formInterest: "Conversion-Focused Website Development",

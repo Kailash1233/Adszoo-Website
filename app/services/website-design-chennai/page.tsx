@@ -76,32 +76,32 @@ export default function WebsiteDesignChennai() {
 
           <div className="grid md:grid-cols-2 gap-6">
             <Link
-              href="/website-design-tambaram"
+              href="/services/website-design-tambaram"
               className="border p-6 rounded-lg"
             >
               Website Design in Tambaram →
             </Link>
 
             <Link
-              href="/website-design-velachery"
+              href="/services/website-design-velachery"
               className="border p-6 rounded-lg"
             >
               Website Design in Velachery →
             </Link>
 
-            <Link href="/website-design-omr" className="border p-6 rounded-lg">
+            <Link href="/services/website-design-omr" className="border p-6 rounded-lg">
               Website Design in OMR →
             </Link>
 
             <Link
-              href="/website-design-porur"
+              href="/services/website-design-porur"
               className="border p-6 rounded-lg"
             >
               Website Design in Porur →
             </Link>
 
             <Link
-              href="/website-design-anna-nagar"
+              href="/services/website-design-anna-nagar"
               className="border p-6 rounded-lg"
             >
               Website Design in Anna Nagar →

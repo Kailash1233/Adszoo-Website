@@ -283,7 +283,7 @@ export const searchPages: SearchPage[] = [
     metaTitle: "GEO Services: Get Recommended by ChatGPT, Gemini & Perplexity | Adszoo",
     metaDescription:
       "Generative Engine Optimisation (GEO): make your brand easy for ChatGPT, Gemini, Claude and Perplexity to understand, trust and recommend. AI-crawler access, entity work, citations. Free Geolix audit.",
-    keywords: ["GEO services", "generative engine optimization", "GEO agency", "rank in ChatGPT", "AI search optimization", "LLM visibility"],
+    keywords: ["GEO services", "GEO SEO services", "generative engine optimization", "GEO agency", "rank in ChatGPT", "AI search optimization", "LLM visibility"],
     eyebrow: "GEO · Generative Engine Optimisation",
     h1: "Get recommended",
     h1Accent: "by ChatGPT, Gemini & Perplexity",
@@ -321,10 +321,10 @@ export const searchPages: SearchPage[] = [
     slug: slugFor("geo", "chennai"),
     discipline: "geo",
     market: "chennai",
-    metaTitle: "GEO Services in Chennai | Generative Engine Optimisation Agency — Adszoo",
+    metaTitle: "GEO Services in Chennai | GEO SEO Company for AI Search — Adszoo",
     metaDescription:
-      "GEO services in Chennai: get your business recommended by ChatGPT, Gemini and Perplexity when people ask for the best in Chennai. AI-crawler access, entity fixes, citations. Free Geolix AI audit.",
-    keywords: ["GEO services in Chennai", "generative engine optimization Chennai", "GEO agency India", "AI search optimization Chennai", "rank in ChatGPT Chennai"],
+      "GEO SEO services in Chennai: get your business recommended by ChatGPT, Gemini and Perplexity when people ask for the best in Chennai. AI-crawler access, entity fixes, citations. Free Geolix audit.",
+    keywords: ["GEO services in Chennai", "GEO SEO company in Chennai", "GEO SEO services in Chennai", "generative engine optimization Chennai", "GEO agency India", "AI search optimization Chennai", "rank in ChatGPT Chennai"],
     eyebrow: "GEO · Chennai",
     h1: "GEO services in Chennai:",
     h1Accent: "get recommended by AI",
@@ -352,6 +352,7 @@ export const searchPages: SearchPage[] = [
       ],
     },
     faqs: [
+      { question: "What is GEO SEO, and is it different from normal SEO?", answer: "GEO SEO (generative engine optimisation) is the AI-search side of SEO. Normal SEO ranks your pages in Google's links; GEO makes ChatGPT, Gemini, Perplexity and Google AI Overviews mention and recommend your business. Adszoo does both together, because AI assistants rely on the same crawlable, trustworthy pages." },
       { question: "Who offers GEO services in Chennai?", answer: "Adszoo, a digital marketing and software company in Chromepet, Chennai, offers generative engine optimisation, backed by its own AI-visibility audit tool, Geolix." },
       { question: "How do I know if ChatGPT recommends my business?", answer: "Ask it the questions your customers ask, or run a free Geolix audit at geolix.adszoo.in for a structured score. We also track prompts monthly for clients." },
       { question: "How long does GEO take?", answer: "Crawler and entity fixes take days. Niche questions can change within weeks; competitive 'best in Chennai' answers take months of mentions and reviews." },
