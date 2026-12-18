@@ -40,6 +40,7 @@ export const areaPages: AreaPage[] = [
     faqs: [
       { question: "Where is Adszoo's office in Chromepet?", answer: "Adszoo is at 43, Ramachandra Road, Nehru Nagar, Chromepet, Chennai 600044, near Vaishnav College and Chromepet railway station on GST Road. Call +91 63690 50929 or WhatsApp +91 81900 69737 before visiting." },
       { question: "Do you run Google and Facebook ads for shops in Chromepet?", answer: "Yes. We run Google Search, Google Maps and Meta (Facebook/Instagram) ads targeted to a few kilometres around your shop, with click-to-call and WhatsApp buttons so enquiries come straight to your phone." },
+      { question: "Do you do website development in Chromepet?", answer: "Yes. Adszoo designs and develops conversion-focused websites, e-commerce stores and custom web apps from our Chromepet office, for businesses in Chromepet, Pallavaram, Tambaram and across Chennai. You can meet the team in person, and every site comes with WhatsApp, call and enquiry tracking." },
       { question: "How long does it take to rank on Google Maps in Chromepet?", answer: "A fully optimised Google Business Profile with regular posts and reviews usually starts improving within 4–8 weeks. Competitive categories on GST Road can take 3–6 months of consistent work." },
     ],
   },

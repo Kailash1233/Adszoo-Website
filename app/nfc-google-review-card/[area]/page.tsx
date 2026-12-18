@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { area } = await params;
   const a = getNfcArea(area);
   if (!a) return { title: "Not found" };
-  const title = `NFC Google Review Card in ${a.area}, Chennai | Tap-to-Review Cards — Adszoo`;
-  const description = `Get more Google reviews for your ${a.area} business. NFC tap-to-review cards with QR backup, programmed with your review link and delivered in ${a.area}. Custom logo on bulk orders. WhatsApp ${CONTACT.productPhone}.`;
+  const title = `Google Review QR Code & NFC Card in ${a.area}, Chennai | Adszoo`;
+  const description = `Google review QR code + NFC tap card for ${a.area} businesses. Customers tap or scan, your review form opens. Custom logo on bulk orders. WhatsApp ${CONTACT.productPhone}.`;
   return {
     title,
     description,
@@ -91,7 +91,7 @@ export default async function NfcAreaPage({ params }: Props) {
                 ]}
               />
               <h1 className="mt-6 text-4xl font-extrabold leading-[1.08] tracking-tighter md:text-5xl">
-                NFC Google Review Card in {a.area}, Chennai
+                Google Review QR Code &amp; NFC Card in {a.area}, Chennai
               </h1>
               <p className="mt-5 text-lg leading-relaxed text-gray-700">
                 <strong>Tap, review, done.</strong> Your customers tap the card with their phone (or scan the QR on the back) and your Google review form opens instantly. More 5-star reviews means a better Google Maps ranking for &quot;near me&quot; searches in {a.area}.

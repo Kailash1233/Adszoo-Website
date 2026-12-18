@@ -180,8 +180,8 @@ export const industries: Industry[] = [
     slug: "marketing-for-dentists",
     industryName: "Dental",
     badge: "Industries / Dental Marketing",
-    heroTitlePrefix: "Marketing For Dental Clinics",
-    heroHighlight: "That Book Chairs",
+    heroTitlePrefix: "Dental SEO & Digital Marketing for Dentists",
+    heroHighlight: "That Fills Chairs",
     heroTitleSuffix: ", Not Just Traffic",
     heroSubtitle:
       "We build clinic websites and run local campaigns structured around what patients actually search before booking — treatment cost, urgency, and \"near me\" — so the right patients find your specific clinic on Google, Maps, and AI search.",
@@ -271,6 +271,11 @@ export const industries: Industry[] = [
     },
     faqs: [
       {
+        question: "What does a dental SEO agency do?",
+        answer:
+          "A dental SEO agency helps your clinic appear when patients search for treatments, costs and 'dentist near me'. That means optimising your Google Business Profile, building treatment and location pages, collecting genuine patient reviews and fixing your website so visitors book. Adszoo does this for dental clinics in Chennai and across India.",
+      },
+      {
         question: "Is local SEO worth it for a single-location dental clinic?",
         answer:
           "Yes, often more than for larger chains — competition for hyper-local, procedure-specific searches near a single clinic is thinner than people assume, and results tend to show faster.",
@@ -290,10 +295,16 @@ export const industries: Industry[] = [
     ctaSubtext: "Let's look at where your clinic is currently invisible in local search.",
     metaTitle: "Dental SEO & Digital Marketing Agency for Dentists in Chennai | Adszoo",
     metaDescription:
-      "Website design, local SEO, and Google Business Profile management for dental clinics — built to convert real patient searches into booked appointments.",
+      "Dental SEO agency in Chennai for dentists and dental clinics: local SEO, Google Maps, clinic websites, reviews and Google Ads that turn patient searches into booked appointments.",
     keywords: [
+      "dental SEO agency",
+      "dental SEO services",
+      "dental SEO Chennai",
+      "dental marketing Chennai",
+      "digital marketing agency for dentists",
       "dental marketing agency",
       "dentist SEO services",
+      "dental SEO company India",
       "dental clinic website design",
       "local SEO for dentists",
       "dental practice digital marketing",

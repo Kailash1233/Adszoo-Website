@@ -116,10 +116,10 @@ export const solutionPages: SolutionPage[] = [
       { name: "TMT 8mm Fe550", qty: "0.5 t", gst: 18, amount: 30000 },
       { name: "Binding wire", qty: "25 kg", gst: 18, amount: 2250 },
     ] },
-    metaTitle: "Cement & Steel Dealer Software | Billing, Stock & Credit for Cement/TMT Dealers — Unizo",
+    metaTitle: "Cement Dealer Management Software | Billing, Stock & Credit — Unizo",
     metaDescription:
       "Software for cement and TMT steel dealers: brand-wise rates, bag/tonne billing, dealer & contractor pricing, credit tracking and GST registers. Offline or cloud. Free demo in Tamil or English.",
-    keywords: ["cement dealer software", "steel dealer billing software", "TMT dealer software", "cement shop billing software", "cement agency software Tamil Nadu"],
+    keywords: ["cement dealer management software", "cement dealer software", "steel dealer billing software", "TMT dealer software", "cement shop billing software", "cement agency software Tamil Nadu"],
     eyebrow: "Unizo for cement & steel dealers",
     h1: "Billing & Stock Software for Cement and TMT Steel Dealers",
     quickAnswer:
@@ -198,10 +198,10 @@ export const solutionPages: SolutionPage[] = [
   {
     slug: "restaurant-queue-management-system-chennai",
     product: Q,
-    metaTitle: "Restaurant Queue Management System in Chennai | QR Waitlist & TV Tokens — Smart Queue",
+    metaTitle: "Restaurant Queue Management System Chennai | QR Code Queue System",
     metaDescription:
       "Restaurant queue management system for Chennai restaurants, messes and cafés: QR waitlist, TV token display, auto table allocation and phone alerts. Tamil, English & Hindi. Live demo at your restaurant.",
-    keywords: ["restaurant queue management system Chennai", "restaurant waiting list system Chennai", "queue management system for restaurants", "restaurant token system Chennai", "hotel waiting list app Chennai"],
+    keywords: ["qr code queue system", "smart queue system", "restaurant queue management system Chennai", "restaurant waiting list system Chennai", "queue management system for restaurants", "restaurant token system Chennai", "hotel waiting list app Chennai"],
     eyebrow: "Smart Queue · Chennai",
     h1: "Restaurant Queue Management System for Chennai Restaurants",
     quickAnswer:
@@ -329,10 +329,10 @@ export const solutionPages: SolutionPage[] = [
   {
     slug: "clinic-token-queue-system",
     product: Q,
-    metaTitle: "Clinic & Hospital Token System | QR Patient Queue with Phone Alerts — Smart Queue",
+    metaTitle: "Clinic Token Management System | QR Patient Queue Software — Smart Queue",
     metaDescription:
       "Patient token and queue system for clinics, hospitals and diagnostic centres: QR check-in, TV token display, phone alerts and reports. Calmer waiting rooms. Set up by Adszoo, Chennai.",
-    keywords: ["clinic token system", "hospital queue management system", "patient token display system", "OPD queue management", "clinic waiting list app"],
+    keywords: ["clinic token management system", "clinic token system", "hospital queue management system", "patient token display system", "OPD queue management", "clinic waiting list app"],
     eyebrow: "Smart Queue for clinics",
     h1: "Token & Queue System for Clinics, Hospitals and Diagnostic Centres",
     quickAnswer:

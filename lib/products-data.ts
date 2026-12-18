@@ -589,7 +589,7 @@ const allProducts: Product[] = [
       "An NFC Google Review Card is a counter or table card with an NFC 213 chip programmed with your business's Google review link: customers tap it with their phone (or scan the QR on the back if their phone has no NFC) and land directly on your Google Maps review form, so leaving a review takes seconds.",
     heroDescription:
       "Most happy customers never leave a review, because finding your listing and the review button takes too many taps. The Adszoo NFC Google Review Card fixes that. Customers tap the card with their phone and your Google review form opens straight away: choose the stars, write a line, submit. Phones without NFC can scan the QR code on the back, which opens the same review page. Place one at your billing counter, reception, tables or delivery bag and watch the reviews build up. Reviews are one of the strongest signals for ranking on Google Maps in Chennai.",
-    metaTitle: "NFC Google Review Card in Chennai | Tap-to-Review Cards & Stands — Adszoo",
+    metaTitle: "Google Review QR Code & NFC Card in Chennai | Adszoo",
     metaDescription:
       "Get more Google reviews with NFC review cards in Chennai: customers tap (or scan the QR) and the review form opens instantly. Programmed for your business, bulk orders for shops, clinics & restaurants. WhatsApp +91 81900 69737.",
     keywords: [
